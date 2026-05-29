@@ -1,16 +1,19 @@
-## Hi there 👋
+<H1 align="center">Prazer! Sou o Jeovan Gabriel</H1>
 
-<!--
-**JeovanGabriel/JeovanGabriel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://br.vexels.com/png-svg/previsualizar/224169/logo-de-programacao-de-computador" alt="silhueta de uma cabeça" min-width="400px" max-width="400px" width="400px" align="right">
 
-Here are some ideas to get you started:
+<p align="left"> 
+  Olá! Me chamo Jeovan Gabriel e sou um grande entusiasta da tecnologia e estou sempre em busca de novos aprendizados nesta área!
+  Atualmente estou cursando Ciência da Computação na Universidade Tuiuti do Paraná, estando ativamente aprimorando meus estudos sobre Tecnologia da Informação.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  💌 Caso queira entrar em contato: 
+</p>
+
+<p align="left">
+  <a href="#" title="Gmail">
+  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=mailto:jeovang.s.goncalves@gmail.com" alt="Gmail"/></a>
+  <a href="#" title="LinkedIn">
+  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=www.linkedin.com/in/jeovan-gabriel-serafim-gonçalves" alt="LinkedIn"/></a>
+</p>
