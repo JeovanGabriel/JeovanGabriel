@@ -1,6 +1,6 @@
 <H1 align="center">Prazer! Sou o Jeovan Gabriel</H1>
 
-<img src="https://images.vexels.com/media/users/3/224169/isolated/preview/dbfe1f493ad01117fa4ec5ba10150e4d-logo-de-programacao-de-computador.png" alt="silhueta de uma cabeça" min-width="400px" max-width="400px" width="400px" align="right">
+<img src="https://images.vexels.com/media/users/3/224169/isolated/preview/dbfe1f493ad01117fa4ec5ba10150e4d-logo-de-programacao-de-computador.png" alt="silhueta de uma cabeça" min-width="200px" max-width="200px" width="200px" align="right">
 
 <p align="left"> 
   Olá! Me chamo Jeovan Gabriel e sou um grande entusiasta da tecnologia e estou sempre em busca de novos aprendizados nesta área!
